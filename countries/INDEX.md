@@ -2,4 +2,4 @@
 
 لینکِ خامِ هر کشوری را که می‌خواهی، جدا به‌عنوان یک subscription اضافه کن:
 
-- 🇽🇽 **نامشخص** (XX) — 609 کانفیگ → `https://raw.githubusercontent.com/mrt0p0l/config-cloud/main/countries/XX.txt`
+- 🇽🇽 **نامشخص** (XX) — 604 کانفیگ → `https://raw.githubusercontent.com/mrt0p0l/config-cloud/main/countries/XX.txt`
